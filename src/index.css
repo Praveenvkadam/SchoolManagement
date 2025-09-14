@@ -1,0 +1,480 @@
+@import url('https://fonts.googleapis.com/css2?family:Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Additional custom styles for the school management system */
+
+/* Classes component specific styles */
+.classes {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.classes-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.classes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+}
+
+.class-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e2e8f0;
+  transition: all 0.2s ease;
+}
+
+.class-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+.class-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.class-name {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 0.25rem;
+}
+
+.class-subject {
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+.class-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+.class-capacity {
+  margin-bottom: 1.5rem;
+}
+
+.capacity-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.capacity-info span {
+  font-size: 0.875rem;
+  color: #64748b;
+}
+
+.capacity-bar {
+  height: 6px;
+  background-color: #f1f5f9;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.capacity-fill {
+  height: 100%;
+  background-color: #2563eb;
+  transition: width 0.3s ease;
+}
+
+.class-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.class-actions .action-btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Attendance component styles */
+.attendance {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.attendance-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.attendance-stats .stat-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.attendance-stats .stat-card.present .stat-icon {
+  background-color: #059669;
+}
+
+.attendance-stats .stat-card.late .stat-icon {
+  background-color: #ea580c;
+}
+
+.attendance-stats .stat-card.absent .stat-icon {
+  background-color: #dc2626;
+}
+
+.attendance-stats .stat-card.rate .stat-icon {
+  background-color: #2563eb;
+}
+
+.attendance-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.date-class-filters {
+  display: flex;
+  gap: 1rem;
+}
+
+.search-actions {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+}
+
+.status-icon.present {
+  color: #059669;
+}
+
+.status-icon.absent {
+  color: #dc2626;
+}
+
+.status-icon.late {
+  color: #ea580c;
+}
+
+.status-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.class-badge {
+  background-color: #e2e8f0;
+  color: #475569;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.student-id {
+  color: #64748b;
+  font-size: 0.75rem;
+}
+
+/* Grades component styles */
+.grades {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.grades-overview {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.overview-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.overview-icon {
+  width: 80px;
+  height: 80px;
+  background-color: #2563eb;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.overview-content h3 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 0.25rem;
+}
+
+.overview-content p {
+  color: #64748b;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.trend {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: #059669;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.top-performers {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e2e8f0;
+}
+
+.top-performers h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+.performer-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.performer-item:last-child {
+  border-bottom: none;
+}
+
+.rank {
+  width: 24px;
+  height: 24px;
+  background-color: #f1f5f9;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.performer-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.performer-info .name {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #1e293b;
+}
+
+.performer-info .score {
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.award-icon {
+  color: #f59e0b;
+}
+
+.grades-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.filter-container {
+  display: flex;
+  gap: 1rem;
+  flex: 1;
+}
+
+.filter-select {
+  min-width: 150px;
+}
+
+.subject-badge {
+  background-color: #ddd6fe;
+  color: #5b21b6;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.assessment-name {
+  font-weight: 500;
+  color: #1e293b;
+}
+
+.score-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 120px;
+}
+
+.score {
+  font-weight: 600;
+  color: #1e293b;
+  font-size: 0.875rem;
+}
+
+.score-bar {
+  height: 4px;
+  background-color: #f1f5f9;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.score-fill {
+  height: 100%;
+  background-color: #2563eb;
+  transition: width 0.3s ease;
+}
+
+.percentage {
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.grade-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.grade-a {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.grade-b {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.grade-c {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.grade-d {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.grade-date {
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+.teacher-name {
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+.student-class {
+  color: #64748b;
+  font-size: 0.75rem;
+}
+
+@media (max-width: 1024px) {
+  .grades-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .overview-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .classes-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .attendance-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .date-class-filters {
+    flex-direction: column;
+  }
+
+  .search-actions {
+    justify-content: space-between;
+  }
+
+  .grades-controls {
+    flex-direction: column;
+  }
+
+  .filter-container {
+    flex-direction: column;
+  }
+
+  .classes-grid {
+    grid-template-columns: 1fr;
+  }
+}
